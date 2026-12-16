@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#241713">
+  <meta name="description" content="Join Athira L J & Hari Sankar as they begin their forever on 22 December 2026.">
+  <meta property="og:type" content="website"><meta property="og:title" content="Athira & Hari · Our Forever Begins">
+  <meta property="og:description" content="With love, we invite you to celebrate our wedding · 22 December 2026 · Anaswara Auditorium">
+  <meta property="og:image" content="assets/couple-river.webp">
+  <title>Athira & Hari — Our Forever Begins</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <audio id="music" preload="metadata" loop></audio>
+  <div class="opening" id="opening" role="button" tabindex="0" aria-label="Open wedding invitation">
+    <div class="opening-glow"></div><div class="cover-frame">
+      <span class="eyebrow">TOGETHER WITH OUR FAMILIES</span>
+      <div class="gold-rule"></div><p class="cover-kicker">A celebration of love</p>
+      <h1 class="cover-names">Athira <i>&</i><br>Hari</h1>
+      <p class="cover-date">22 · 12 · 2026</p><div class="gold-rule short"></div>
+      <span class="open-prompt"><span class="open-dot"></span> TAP TO OPEN INVITATION</span>
+    </div><span class="cover-corner c1"></span><span class="cover-corner c2"></span><span class="cover-corner c3"></span><span class="cover-corner c4"></span>
+  </div>
+  <header class="topbar"><a class="monogram" href="#home">A <span>&</span> H</a><button class="music-btn" id="musicBtn" aria-label="Toggle music"><span class="music-bars"><i></i><i></i><i></i><i></i></span><span id="musicLabel">MUSIC OFF</span></button></header>
+  <main id="home">
+    <section class="hero section-pad">
+      <div class="hero-copy reveal"><p class="eyebrow">THE BEGINNING OF FOREVER</p><h2>Two hearts.<br><em>One beautiful</em> journey.</h2><p class="hero-sub">With joyful hearts, we invite you to celebrate our wedding.</p><a href="#invitation" class="scroll-cue"><span class="scroll-line"></span> SCROLL TO EXPLORE</a></div>
+      <div class="hero-photo reveal"><img id="heroPhoto" alt="Athira and Hari together by a forest stream"><span class="photo-caption">A little glimpse of our story</span></div>
+      <div class="hero-stamp">A&H<br><small>2026</small></div>
+    </section>
+    <section class="invitation section-pad" id="invitation"><p class="eyebrow reveal">WITH LOVE & BLESSINGS</p><h2 class="section-title reveal">You are <em>invited</em></h2><p class="invite-message reveal" id="message"></p><div class="names-lockup reveal"><span id="brideName"></span><b>&</b><span id="groomName"></span></div><p class="small-note reveal">request the pleasure of your company</p></section>
+    <section class="scratch-section section-pad"><p class="eyebrow reveal">A DATE TO REMEMBER</p><h2 class="section-title reveal">A little <em>surprise</em> awaits</h2><p class="scratch-hint reveal">Gently rub the card to reveal our special day</p>
+      <div class="scratch-card reveal" id="scratchCard"><div class="scratch-under"><span class="scratch-label">SAVE OUR DATE</span><strong id="scratchDate">22 · 12 · 2026</strong><span class="scratch-time" id="scratchTime">11:55 AM</span><span class="petal-word">The day our forever begins</span></div><canvas id="scratchCanvas" aria-label="Scratch to reveal the wedding date"></canvas></div>
+      <p class="scratch-foot">A day made more beautiful with you.</p>
+    </section>
+    <section class="countdown section-pad"><p class="eyebrow reveal">COUNTING EVERY MOMENT</p><h2 class="section-title reveal">Until <em>forever</em></h2><div class="timer reveal"><div><strong id="days">--</strong><span>DAYS</span></div><i>:</i><div><strong id="hours">--</strong><span>HOURS</span></div><i>:</i><div><strong id="minutes">--</strong><span>MINUTES</span></div><i>:</i><div><strong id="seconds">--</strong><span>SECONDS</span></div></div><p class="countdown-note">The best chapter is almost here.</p></section>
+    <section class="story section-pad"><div class="story-image reveal"><img id="storyPhoto" alt="Athira and Hari sharing a quiet moment in the woods"></div><div class="story-copy reveal"><p class="eyebrow">OUR LITTLE WORLD</p><h2>And so,<br><em>our story</em> continues.</h2><p>From a thousand little moments to one unforgettable promise — we can't wait to celebrate this new beginning with you.</p><span class="signature">With love, Athira & Hari</span></div></section>
+    <section class="gallery section-pad"><p class="eyebrow reveal">MOMENTS WE KEEP</p><h2 class="section-title reveal">Our <em>gallery</em></h2><div class="gallery-grid"><figure class="gallery-main reveal"><img id="galleryOne" alt="Couple holding hands by a stream"><figcaption>Side by side, always.</figcaption></figure><figure class="gallery-second reveal"><img id="galleryTwo" alt="A tender moment between the couple in the forest"><figcaption>Every moment, a memory.</figcaption></figure></div></section>
+    <section class="venue section-pad"><p class="eyebrow reveal">CELEBRATE WITH US</p><h2 class="section-title reveal">The <em>where & when</em></h2><div class="venue-card reveal"><div class="venue-date"><span>DEC</span><strong>22</strong><span>2026 · TUESDAY</span></div><div class="venue-details"><h3 id="venueName">Anaswara Auditorium</h3><p id="venueDate">22 December 2026</p><p id="venueTime">11:55 AM</p><a id="mapLink" class="map-button" target="_blank" rel="noopener">VIEW LOCATION <span>↗</span></a></div></div><p class="venue-note reveal">Your presence is the most beautiful gift.</p></section>
+    <footer class="footer section-pad"><div class="footer-flourish">✳</div><p class="eyebrow">WITH ALL OUR LOVE</p><h2>Athira <em>&</em> Hari</h2><p>We can't wait to see you there.</p><button id="shareBtn" class="share-button">SHARE THE INVITATION ↗</button><small>MADE WITH LOVE · 22.12.2026</small></footer>
+  </main>
+  <div class="toast" id="toast" aria-live="polite"></div>
+  <script src="config.js"></script><script src="script.js"></script>
+</body></html>
